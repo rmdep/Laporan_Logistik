@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="List Inventaris Logistik Polimedia">
+<meta name="author" content="Polimedia">
+<title>List Inventaris</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto 20px auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 10px 15px;
+        border: 2px solid #007bff;
+        border-radius: 8px;
+        font-size: 16px;
+        outline: none;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+        border-radius: 10px;
+        background: white;
+    }
+
+    thead {
+        background: #007bff;
+        color: white;
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    tr:hover {
+        background: #f1f8ff;
+    }
+
+    th {
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<h2>Data Inventaris</h2>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Cari nama barang atau kategori...">
+</div>
+
+<table id="dataTable">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nama Barang</th>
+      <th>Kategori</th>
+      <th>Jumlah</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>2</td><td>Alat Makan (Jenis)</td><td>Logistik Lainnya</td><td>12</td></tr>
+    <tr><td>3</td><td>Bendera</td><td>Logistik Lainnya</td><td>2</td></tr>
+    <tr><td>4</td><td>HT</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>5</td><td>Senter</td><td>Alat Pendakian</td><td>7</td></tr>
+    <tr><td>6</td><td>Matras Alumunium</td><td>Alat Pendakian</td><td>1</td></tr>
+    <tr><td>7</td><td>Webing Hijau</td><td>Alat Pendakian</td><td>1</td></tr>
+    <tr><td>8</td><td>Printer</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>9</td><td>Berkas</td><td>Logistik Lainnya</td><td>3</td></tr>
+    <tr><td>10</td><td>Palu Sidang</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>11</td><td>Stempel</td><td>Logistik Lainnya</td><td>3</td></tr>
+    <tr><td>12</td><td>Alat Tulis (Jenis)</td><td>Logistik Lainnya</td><td>0</td></tr>
+    <tr><td>13</td><td>Harnes Full Body</td><td>Alat Panjat</td><td>2</td></tr>
+    <tr><td>14</td><td>Karabiner (pair)</td><td>Alat Panjat</td><td>6</td></tr>
+    <tr><td>15</td><td>Harnes Not Full Body</td><td>Alat Panjat</td><td>1</td></tr>
+    <tr><td>16</td><td>Ascender</td><td>Alat Panjat</td><td>1</td></tr>
+    <tr><td>17</td><td>Descender</td><td>Alat Panjat</td><td>1</td></tr>
+    <tr><td>18</td><td>Tali Tambang</td><td>Alat Panjat</td><td>2</td></tr>
+    <tr><td>19</td><td>Keril Eiger</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>20</td><td>Berkas (Proposal) 2025</td><td>Logistik Lainnya</td><td>7</td></tr>
+    <tr><td>21</td><td>Bendera Merah Putih</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>22</td><td>Kipas</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>23</td><td>Kulkas</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>24</td><td>Lilin</td><td>Logistik Lainnya</td><td>7</td></tr>
+    <tr><td>25</td><td>Berkas Ular Kayu</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>26</td><td>Berkas Kunang - Kunang</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>27</td><td>Keril (old)</td><td>Alat Pendakian</td><td>6</td></tr>
+    <tr><td>28</td><td>Helmet</td><td>Alat Panjat</td><td>3</td></tr>
+    <tr><td>29</td><td>Tramontina</td><td>Alat Pendakian</td><td>1</td></tr>
+    <tr><td>30</td><td>Kapak</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>31</td><td>Gas Portable</td><td>Alat Pendakian</td><td>12</td></tr>
+    <tr><td>32</td><td>Gas Melon</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>33</td><td>Tenda Kap 9</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>34</td><td>Oksigen</td><td>Alat Pendakian</td><td>5</td></tr>
+    <tr><td>35</td><td>Webing</td><td>Alat Pendakian</td><td>13</td></tr>
+    <tr><td>36</td><td>Pocon</td><td>Alat Pendakian</td><td>3</td></tr>
+    <tr><td>37</td><td>Slayer Balukuwana</td><td>Alat Pendakian</td><td>7</td></tr>
+    <tr><td>38</td><td>Sleeping Bag</td><td>Alat Pendakian</td><td>4</td></tr>
+    <tr><td>39</td><td>Selang Gas</td><td>Logistik Lainnya</td><td>2</td></tr>
+    <tr><td>40</td><td>Cas HT</td><td>Logistik Lainnya</td><td>1</td></tr>
+    <tr><td>41</td><td>Light Camping</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>42</td><td>Tenda (Biasa)</td><td>Alat Pendakian</td><td>4</td></tr>
+    <tr><td>43</td><td>Baterai Alkaline (Pack)</td><td>Logistik Lainnya</td><td>2</td></tr>
+    <tr><td>44</td><td>Cover Bag</td><td>Alat Pendakian</td><td>3</td></tr>
+    <tr><td>45</td><td>Matras</td><td>Alat Pendakian</td><td>6</td></tr>
+    <tr><td>46</td><td>Petaka</td><td>Logistik Lainnya</td><td>2</td></tr>
+    <tr><td>47</td><td>Nesting (old)</td><td>Alat Pendakian</td><td>5</td></tr>
+    <tr><td>48</td><td>Sepatu Boots (pair)</td><td>Alat Pendakian</td><td>5</td></tr>
+    <tr><td>49</td><td>DryBag</td><td>Alat Pendakian</td><td>1</td></tr>
+    <tr><td>50</td><td>FireStarter</td><td>Alat Pendakian</td><td>1</td></tr>
+    <tr><td>51</td><td>Kompas Orientering</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>52</td><td>Kompas Orientering</td><td>Alat Pendakian</td><td>2</td></tr>
+    <tr><td>53</td><td>Sepatu PDL (Pair)</td><td>Alat Pendakian</td><td>2</td></tr>
+  </tbody>
+</table>
+
+<script>
+document.getElementById("searchInput").addEventListener("keyup", function () {
+    let input = this.value.toLowerCase();
+    let rows = document.querySelectorAll("#dataTable tbody tr");
+
+    rows.forEach(row => {
+        let text = row.textContent.toLowerCase();
+        row.style.display = text.includes(input) ? "" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
